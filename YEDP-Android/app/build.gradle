@@ -1,0 +1,20 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'bw.gov.yedp'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'bw.gov.yedp'
+        minSdk 29            // Android 10 and newer (Samsung A31 ships with Android 10)
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies { implementation 'androidx.core:core:1.12.0' }

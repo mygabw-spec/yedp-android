@@ -1,0 +1,6 @@
+# YEDP server certificate pins (SHA-256 of the certificate public key, base64).
+# The app trusts a server only if its certificate key is listed here (or Android already trusts it).
+# new server certificate (YEDP-certs/apache/yedp-server.crt)
+sha256/g5r+FvM0gzUqtO2Ro4hVJ6s9m4Dp5oskUM+MvZkg6Q4=
+# first certificate you uploaded (yedp.crt)
+sha256/3guMyOgruerv0SorZn0cn0/wpAWzfer/cCm2zXrwGQc=
